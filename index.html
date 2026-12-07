@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wilson Rosário | Portfólio</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: Arial, sans-serif;
+      background: #07111f;
+      color: #f5f7fa;
+      line-height: 1.7;
+    }
+    header {
+      padding: 20px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #0b192b;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    .logo { color: #ffd447; font-size: 22px; font-weight: bold; }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 18px;
+      font-size: 14px;
+    }
+    nav a:hover { color: #ffd447; }
+    section { padding: 75px 9%; }
+    .hero {
+      min-height: 80vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+    }
+    .hero p:first-child { color: #ffd447; }
+    h1 { font-size: clamp(38px, 7vw, 65px); line-height: 1.15; }
+    h1 span, h2 span { color: #ffd447; }
+    .hero h2 { margin-top: 12px; color: #c5ceda; font-size: 25px; }
+    .btn {
+      display: inline-block;
+      margin-top: 25px;
+      background: #ffd447;
+      color: #07111f;
+      padding: 12px 24px;
+      border-radius: 7px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    h2 { font-size: 32px; margin-bottom: 22px; }
+    .about, .skills, .projects, .contact { background: #0b192b; }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: #12243a;
+      padding: 22px;
+      border-radius: 12px;
+      border: 1px solid #263b55;
+    }
+    .card h3 { color: #ffd447; margin-bottom: 10px; }
+    .contact a { color: #ffd447; }
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #aab6c5;
+    }
+    @media(max-width: 650px) {
+      header { flex-direction: column; gap: 12px; }
+      nav a { margin: 0 6px; font-size: 12px; }
+      section { padding: 55px 7%; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Wilson Rosário.</div>
+    <nav>
+      <a href="#inicio">Início</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#habilidades">Habilidades</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="inicio">
+    <p>OLÁ! SEJA BEM-VINDO AO MEU PORTFÓLIO</p>
+    <h1>Sou <span>Wilson Rosário</span></h1>
+    <h2>Bem-vindo ao meu mundo digital.</h2>
+    <p>Este é o meu espaço pessoal, onde apresento quem sou e os meus trabalhos.</p>
+    <a class="btn" href="#sobre">Conhecer-me</a>
+  </section>
+
+  <section class="about" id="sobre">
+    <h2>Sobre <span>Mim</span></h2>
+    <p>O meu nome é Wilson Rosário. Sou uma pessoa dedicada, curiosa e com vontade de aprender e crescer. Gosto de tecnologia, criatividade e de novos desafios. Este portfólio apresenta a minha identidade e o meu percurso.</p>
+    <p>📍 Maputo, Moçambique</p>
+  </section>
+
+  <section id="habilidades">
+    <h2>Minhas <span>Habilidades</span></h2>
+    <div class="cards">
+      <div class="card"><h3>Comunicação</h3><p>Capacidade de comunicar e trabalhar com outras pessoas.</p></div>
+      <div class="card"><h3>Criatividade</h3><p>Interesse em ideias novas e soluções criativas.</p></div>
+      <div class="card"><h3>Tecnologia</h3><p>Interesse em aprender ferramentas e tecnologias digitais.</p></div>
+    </div>
+  </section>
+
+  <section class="projects" id="projetos">
+    <h2>Meus <span>Projetos</span></h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Meu Portfólio</h3>
+        <p>O meu primeiro espaço pessoal na internet.</p>
+      </div>
+      <div class="card">
+        <h3>Novos Projetos</h3>
+        <p>Em breve, mais trabalhos e experiências serão apresentados aqui.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contacto">
+    <h2>Entre em <span>Contacto</span></h2>
+    <p>Obrigado pela visita! Será um prazer entrar em contacto.</p>
+    <p>📍 Maputo, Moçambique</p>
+    <p>✉️ Email: <a href="mailto:Wilsnrosario.099.com@gmail.com">Wilsnrosario.099.com@gmail.com</a></p>
+  </section>
+
+  <footer>
+    © 2026 Wilson Rosário. Todos os direitos reservados.
+  </footer>
+</body>
+</html>
